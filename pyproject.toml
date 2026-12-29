@@ -182,6 +182,8 @@ tag = false
 # spelled it `--with-editable .`; rhiza-task passes these as plain `--with`, and a
 # non-editable install of the source tree serves the same purpose for a one-shot build.
 [tool.rhiza-task]
+# The rhiza-task version used here defaults to 0.7.0; drop this pin once its default has caught up.
+pytest-rhiza = "pytest-rhiza==0.9.0"
 mkdocs-extra-packages = ["mkdocstrings[python]", "mkdocs_graphviz<2", "."]
 
 # Both are permissively licensed, but their License metadata is the whole bundled licence
